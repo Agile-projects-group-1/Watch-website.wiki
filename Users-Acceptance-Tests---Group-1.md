@@ -1,5 +1,5 @@
-|When: 05/11/2021 2:00 PM| Who: Jason/Nissen|Application: Timups|
--------------------------------------------------------------------
+|When: 05/11/2021 2:00 PM|| Who: Jason/Nissen||Application: Timups|
+|------|-----|-----|------|-----|
 |ID|Scenario Title|Status|Scenario|Remarks|
 |1|Home Page (index.html)|Failed|Given index.html launched, when click the Users button or the Shopping cart button, Search button, it has no response|You can add links to these buttons.|
 |2|Startup page notification|Pass|Given index.html launched, When click the word of the contents of HOME, WATCHES, ABOUT, CONTACTUS, ORDERS, it turns to the page.|The notification is clearly shown on the pages, try to give more informations to it.|
