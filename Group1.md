@@ -139,5 +139,6 @@ Power：Powerful
 ## Risk Register
 [Risk Register](https://we.tl/t-h1ziJOcUQ7)
 
-User Acceptance Tests
+## User Acceptance Tests
+[User Acceptance Tests](https://github.com/Agile-projects-group-1/Watch-website/blob/master/Users%20Acceptance%20Tests.md)
 
