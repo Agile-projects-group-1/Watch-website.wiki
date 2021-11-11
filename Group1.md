@@ -9,7 +9,7 @@ This is our agile project, our group is no.1
 
 
 ## Stakeholder register
-
+[Stakeholder register](https://github.com/Agile-projects-group-1/Watch-website/blob/master/Stakeholder%20register.md)
 
 ## Persona
 
