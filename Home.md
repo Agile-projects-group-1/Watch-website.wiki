@@ -15,11 +15,7 @@ This is our agile project, our group is no.1
 [Persona](https://github.com/Agile-projects-group-1/Watch-website/blob/master/persona.md)
 
 ## Resource list
-
-|Deliverables| Resource name | Amount of resources | Cost |
-|--|--|--|--|
-| Task | Description|
-|1.0 Planning | Team member meeting | 2 hours x 50$ | 1005
+[Resource list](https://github.com/Agile-projects-group-1/Watch-website/blob/master/Resource%20list.md)
 
 
 ## Meeting report
