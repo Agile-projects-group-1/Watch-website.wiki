@@ -27,6 +27,8 @@ This is our agile project, our group is no.1
 
 [Weekly Meeting Report-Iteration 2](https://github.com/Agile-projects-group-1/Watch-website/blob/master/Group%20Meeting%20Report%20Iteration%202.docx)
 
+[Weekly Meeting Report-Iteration 3](https://github.com/Agile-projects-group-1/Watch-website/blob/master/Group%20Meeting%20Report%20Iteration%203.docx)
+
 ## Gantt charts
 [Gantt charts](https://we.tl/t-YFa240TKuk)
 
