@@ -26,7 +26,7 @@ This is our agile project, our group is no.1
 [Weekly Meeting Report-Iteration 3](https://github.com/Agile-projects-group-1/Watch-website/blob/master/Group%20Meeting%20Report%20Iteration%203.docx)
 
 ## Gantt charts
-[Gantt charts](https://we.tl/t-YFa240TKuk)
+[Gantt charts](https://github.com/Agile-projects-group-1/Watch-website/blob/master/Gantt%20chart.pdf)
 
 ## Risk Register
 [Risk Register](https://github.com/Agile-projects-group-1/Watch-website/blob/master/Risk%20register.md)
