@@ -33,7 +33,7 @@ This is our agile project, our group is no.1
 [Gantt charts](https://we.tl/t-YFa240TKuk)
 
 ## Risk Register
-[Risk Register](https://we.tl/t-h1ziJOcUQ7)
+[Risk Register](https://github.com/Agile-projects-group-1/Watch-website/blob/master/Risk%20register.md)
 
 ## User Acceptance Tests
 [User Acceptance Tests](https://github.com/Agile-projects-group-1/Watch-website/blob/master/Users%20Acceptance%20Tests.md)
